@@ -10,50 +10,264 @@
 <meta property="og:title" content="Relocation Bonus Tax 2026: Rates, Calculator &amp; How to Keep More">
 <meta property="og:description" content="Relocation bonuses are taxed as supplemental wages. See exactly how much is withheld and what you take home.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📦</text></svg>">
+<meta name="theme-color" content="#0b1f33">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2310b981'/><path d='M9 17l5 5 9-11' stroke='white' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#16202c;--muted:#5a6675;--line:#e3e7ec;--bg:#fafbfc;--card:#fff;--accent:#0b6e4f;--accent-soft:#e7f4ef;--warn:#8a5a00;--warn-soft:#fff6e0}
+:root{
+ --navy:#0b1f33;--navy-2:#12304d;--ink:#0f1b2a;--text:#334155;--muted:#64748b;
+ --line:#e5e9f0;--bg:#f6f8fb;--card:#fff;
+ --green:#10b981;--green-d:#059669;--green-soft:#ecfdf5;
+ --amber:#f59e0b;--amber-soft:#fffbeb;--blue:#3b82f6;--violet:#8b5cf6;--rose:#f43f5e;
+ --radius:16px;--shadow:0 1px 2px rgba(15,27,42,.04),0 8px 24px rgba(15,27,42,.06);
+ --shadow-lg:0 20px 50px rgba(2,12,27,.25);
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--accent)}
-header.top{background:var(--card);border-bottom:1px solid var(--line)}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
-.brand{font-weight:700;text-decoration:none;color:var(--ink)}
-.top nav a{margin-left:18px;font-size:15px;text-decoration:none;color:var(--muted)}
-.hero{padding:48px 0 28px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
-.lede{font-size:19px;color:var(--muted);margin:0 0 8px}
-.updated{font-size:14px;color:var(--muted)}
-.answer{background:var(--accent-soft);border-left:4px solid var(--accent);padding:18px 22px;border-radius:6px;margin:24px 0}
-.answer p{margin:0}
-h2{font-size:28px;line-height:1.25;margin:52px 0 14px;letter-spacing:-.01em}
-h3{font-size:20px;margin:28px 0 8px}
-table{width:100%;border-collapse:collapse;margin:16px 0;background:var(--card);font-size:16px}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#f1f4f7;font-weight:600}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;overflow-x:hidden;font:16.5px/1.7 "Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:var(--green-d);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{color:var(--ink);letter-spacing:-.02em;line-height:1.2}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(11,31,51,.92);backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#34d399,#059669);display:grid;place-items:center;box-shadow:0 4px 14px rgba(16,185,129,.4)}
+.logo-mark svg{width:18px;height:18px;stroke:#fff;stroke-width:3}
+.logo span{color:#6ee7b7}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{color:#cbd5e1;font-size:15px;font-weight:500;padding:8px 12px;border-radius:8px}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.06);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:11px 20px;border-radius:10px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-green{background:var(--green);color:#04261a !important;box-shadow:0 6px 18px rgba(16,185,129,.35)}
+.btn-green:hover{background:#34d399}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff !important;border:1px solid rgba(255,255,255,.18)}
+.nav .btn{margin-left:8px;padding:9px 16px}
+.menu-toggle{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+
+/* Hero */
+.hero{position:relative;background:radial-gradient(1200px 500px at 80% -10%,rgba(16,185,129,.22),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(59,130,246,.18),transparent 60%),linear-gradient(180deg,var(--navy),#0d2742);color:#cbd5e1;padding:72px 0 140px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,#000 40%,transparent)}
+.hero .container{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(16,185,129,.12);border:1px solid rgba(110,231,183,.3);color:#a7f3d0;font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:22px}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+.hero h1{color:#fff;font-size:clamp(34px,4.6vw,56px);font-weight:800;margin:0 0 20px;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#6ee7b7,#34d399 40%,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:19px;color:#cbd5e1;margin:0 0 26px;max-width:560px}
+.checks{list-style:none;padding:0;margin:0 0 32px;display:grid;gap:10px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:#e2e8f0}
+.checks .ck{width:22px;height:22px;border-radius:50%;background:rgba(16,185,129,.18);display:grid;place-items:center;flex-shrink:0;margin-top:2px}
+.checks .ck svg{width:13px;height:13px;stroke:#6ee7b7;stroke-width:3.2}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.meta-row{display:flex;gap:22px;margin-top:30px;font-size:13.5px;color:#94a3b8;flex-wrap:wrap}
+.meta-row span{display:flex;align-items:center;gap:7px}
+.meta-row svg{width:16px;height:16px}
+
+/* Calculator */
+.calc{background:#fff;border-radius:22px;box-shadow:var(--shadow-lg);padding:28px;color:var(--text);position:relative}
+.calc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.calc-head h2{margin:0;font-size:20px}
+.badge{font-size:12px;font-weight:700;color:var(--green-d);background:var(--green-soft);padding:4px 10px;border-radius:999px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#f1f5f9;padding:4px;border-radius:12px;margin-bottom:18px}
+.seg button{border:0;background:none;padding:9px 10px;border-radius:9px;font:600 14px inherit;font-family:inherit;color:var(--muted);cursor:pointer}
+.seg button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.input{position:relative}
+.input .pre,.input .suf{position:absolute;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:600}
+.input .pre{left:14px}.input .suf{right:14px}
+.input input{width:100%;padding:12px 14px;font:600 17px inherit;font-family:inherit;color:var(--ink);border:1.5px solid var(--line);border-radius:11px;background:#fbfcfe;transition:border .15s,box-shadow .15s}
+.input input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px rgba(16,185,129,.15);background:#fff}
+.input.has-pre input{padding-left:30px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toggles{display:grid;gap:8px;margin:4px 0 18px}
+.toggle{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--text);cursor:pointer;line-height:1.35}
+.toggle input{appearance:none;width:36px;height:20px;border-radius:999px;background:#cbd5e1;position:relative;flex-shrink:0;cursor:pointer;transition:background .2s}
+.toggle input::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.toggle input:checked{background:var(--green)}
+.toggle input:checked::after{left:18px}
+.result{background:linear-gradient(135deg,#0b1f33,#12304d);border-radius:16px;padding:20px;color:#cbd5e1}
+.result .lbl{font-size:13px;color:#94a3b8}
+.result .big{font-size:38px;font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1.1;margin:4px 0}
+.result .sub{font-size:13px;color:#6ee7b7}
+.bar{display:flex;height:10px;border-radius:999px;overflow:hidden;margin:16px 0 12px;background:#1e3a5f}
+.bar i{display:block;height:100%;transition:width .35s ease}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:13px}
+.legend div{display:flex;justify-content:space-between;gap:8px}
+.legend b{color:#fff;font-weight:600;font-variant-numeric:tabular-nums}
+.legend .sw{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:7px}
+.calc-note{font-size:12px;color:var(--muted);margin:12px 0 0;line-height:1.5}
+
+/* Stats */
+.stats{margin-top:-80px;position:relative;z-index:2}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{background:#fff;border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stat .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}
+.stat .v{font-size:30px;font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1}
+.stat .k{font-size:14px;color:var(--muted);margin-top:6px}
+
+/* Layout */
+.layout{display:grid;grid-template-columns:260px 1fr;gap:56px;padding:72px 24px 40px;max-width:1200px;margin:0 auto}
+.toc{position:sticky;top:96px;align-self:start}
+.toc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.toc h4{margin:0 0 10px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;font-size:14px;color:var(--text);line-height:1.4;counter-increment:t}
+.toc li a::before{content:counter(t,decimal-leading-zero);color:#94a3b8;font-weight:700;font-size:12px;padding-top:1px}
+.toc li a:hover{background:#f1f5f9;text-decoration:none}
+.toc li a.active{background:var(--green-soft);color:var(--green-d);font-weight:600}
+.toc li a.active::before{color:var(--green)}
+.toc-cta{margin-top:16px;background:linear-gradient(135deg,#0b1f33,#12304d);border-radius:var(--radius);padding:20px;color:#cbd5e1;font-size:14px}
+.toc-cta strong{display:block;color:#fff;font-size:16px;margin-bottom:6px}
+.toc-cta .btn{margin-top:12px;width:100%;justify-content:center}
+
+article{min-width:0}
+.section{margin-bottom:72px}
+.sec-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.sec-ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex-shrink:0}
+.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--green-d)}
+.section h2{font-size:clamp(26px,3vw,34px);margin:4px 0 16px;font-weight:800}
+.section h3{font-size:20px;margin:30px 0 10px;font-weight:700}
+.section p{margin:0 0 16px}
+.lead{font-size:18px;color:#475569}
+
+.answer{background:#fff;border:1px solid var(--line);border-left:5px solid var(--green);border-radius:var(--radius);padding:24px 26px;box-shadow:var(--shadow);margin-bottom:56px}
+.answer h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--green-d);margin:0 0 8px}
+.answer p{margin:0;font-size:17.5px;color:var(--ink)}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:20px 0}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(15,27,42,.09)}
+.card h4{margin:12px 0 6px;font-size:17px}
+.card p{margin:0;font-size:15px;color:var(--muted)}
+.card .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-top:12px}
+.tag.red{background:#fff1f2;color:#be123c}.tag.green{background:var(--green-soft);color:var(--green-d)}.tag.amber{background:var(--amber-soft);color:#b45309}
+
+.c-green{background:var(--green-soft);color:var(--green-d)}
+.c-blue{background:#eff6ff;color:#2563eb}
+.c-violet{background:#f5f3ff;color:#7c3aed}
+.c-amber{background:var(--amber-soft);color:#d97706}
+.c-rose{background:#fff1f2;color:#e11d48}
+.c-slate{background:#f1f5f9;color:#475569}
+
+.table-wrap{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:20px 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td,tr:last-child th{border-bottom:0}
+thead th{background:#f8fafc;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.toc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 22px}
-.toc ol{margin:6px 0 0;padding-left:20px}
-.toc li{margin:3px 0}
-.calc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;margin:20px 0}
-.calc .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.calc label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
-.calc input[type=number]{width:100%;padding:10px 12px;font-size:17px;border:1px solid #c9d1da;border-radius:6px}
-.calc .check{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:15px}
-.result{margin-top:20px}
-.big{font-size:30px;font-weight:700;color:var(--accent)}
-.note{background:var(--warn-soft);border-left:4px solid #e0a800;padding:14px 18px;border-radius:6px;margin:20px 0;color:#3d2c00}
-.tabs{display:flex;gap:8px;margin-bottom:18px}
-.tabs button{border:1px solid var(--line);background:#f1f4f7;padding:8px 14px;border-radius:6px;font-size:15px;cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
-details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0}
-summary{font-weight:600;cursor:pointer}
-details p{margin:10px 0 0}
-ul.tight li{margin:4px 0}
-footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;font-size:14px;color:var(--muted)}
-@media(max-width:600px){.top nav{display:none}}
+.rate{display:inline-block;font-weight:800;color:var(--ink);background:#f1f5f9;padding:2px 10px;border-radius:8px}
+.rate.hl{background:var(--green-soft);color:var(--green-d)}
+.caption{font-size:13.5px;color:var(--muted);margin-top:-8px}
+
+.methods{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.method{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);position:relative}
+.method.pop{border:2px solid var(--green)}
+.method .ribbon{position:absolute;top:-12px;left:20px;background:var(--green);color:#04261a;font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
+.method h4{margin:0 0 8px;font-size:18px}
+.method p{font-size:15px;margin:0;color:var(--muted)}
+
+.callout{display:flex;gap:14px;border-radius:var(--radius);padding:20px 22px;margin:24px 0}
+.callout.warn{background:var(--amber-soft);border:1px solid #fde68a;color:#78350f}
+.callout.info{background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a}
+.callout.tip{background:var(--green-soft);border:1px solid #a7f3d0;color:#064e3b}
+.callout svg{margin-top:2px}
+.callout p{margin:0}
+
+/* Receipt */
+.receipt{display:grid;grid-template-columns:1.1fr .9fr;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);margin:20px 0}
+.receipt .lines{padding:26px}
+.receipt .line{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-variant-numeric:tabular-nums}
+.receipt .line .neg{color:#e11d48;font-weight:600}
+.receipt .line.total{border:0;border-top:2px solid var(--ink);margin-top:6px;padding-top:14px;font-weight:800;color:var(--ink);font-size:19px}
+.receipt .line.total span:last-child{color:var(--green-d)}
+.receipt .viz{background:linear-gradient(160deg,#0b1f33,#12304d);padding:26px;color:#cbd5e1;display:flex;flex-direction:column;justify-content:center}
+.donut{width:170px;height:170px;margin:0 auto 18px;border-radius:50%;background:conic-gradient(var(--green) 0 65.35%,#3b82f6 65.35% 87.35%,#8b5cf6 87.35% 95%,#f59e0b 95% 100%);display:grid;place-items:center}
+.donut div{width:116px;height:116px;border-radius:50%;background:#0f2a45;display:grid;place-items:center;text-align:center;line-height:1.2}
+.donut b{display:block;color:#fff;font-size:26px;font-weight:800}
+.donut small{font-size:12px;color:#94a3b8}
+.viz .legend{grid-template-columns:1fr 1fr}
+
+.formula{background:linear-gradient(135deg,#0b1f33,#12304d);color:#fff;border-radius:20px;padding:32px;text-align:center;margin:22px 0;position:relative;overflow:hidden}
+.formula::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(rgba(16,185,129,.35),transparent 70%)}
+.formula .f{font-size:clamp(18px,2.4vw,24px);font-weight:700;letter-spacing:-.01em}
+.formula .f span{color:#6ee7b7}
+.formula .ex{margin-top:12px;color:#94a3b8;font-size:15px}
+.formula .ex b{color:#fff}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.chip b{color:var(--green-d);margin-right:6px}
+
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.tl{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.tl .when{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.tl h4{margin:6px 0 10px;font-size:18px}
+.tl ul{margin:0;padding-left:18px;font-size:15px}
+.tl li{margin:6px 0}
+
+.steps{counter-reset:s;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 22px 70px;position:relative;box-shadow:var(--shadow)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:36px;height:36px;border-radius:10px;background:var(--navy);color:#6ee7b7;font-weight:800;display:grid;place-items:center}
+.step h4{margin:0 0 4px;font-size:16.5px}
+.step p{margin:0;font-size:14.5px;color:var(--muted)}
+
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin:10px 0;box-shadow:0 1px 2px rgba(0,0,0,.03);transition:box-shadow .2s}
+.faq details[open]{box-shadow:var(--shadow);border-color:#cfe9df}
+.faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 22px;font-weight:700;color:var(--ink);position:relative;font-size:16.5px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:8px;background:#f1f5f9;display:grid;place-items:center;font-size:20px;font-weight:600;color:var(--muted);transition:transform .2s,background .2s}
+.faq details[open] summary::after{content:"−";background:var(--green-soft);color:var(--green-d)}
+.faq details p{margin:0;padding:0 22px 20px;color:var(--text)}
+
+.cta-band{max-width:1152px;margin:20px auto 80px;border-radius:24px;background:radial-gradient(600px 300px at 90% 0,rgba(16,185,129,.35),transparent 60%),linear-gradient(135deg,#0b1f33,#133659);padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px;color:#cbd5e1}
+.cta-band h2{color:#fff;margin:0 0 6px;font-size:30px;font-weight:800}
+.cta-band p{margin:0}
+
+footer{background:#07182a;color:#94a3b8;padding:56px 0 30px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h5{color:#fff;font-size:14px;margin:0 0 14px;text-transform:uppercase;letter-spacing:.08em}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:8px 0}
+footer a{color:#cbd5e1}
+footer .logo{margin-bottom:14px}
+footer .bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:40px;padding-top:22px;font-size:13px;line-height:1.6}
+
+@media (max-width:1024px){
+ .hero .container{grid-template-columns:minmax(0,1fr)}
+ .hero{padding-bottom:120px}
+ .stats .grid{grid-template-columns:repeat(2,1fr)}
+ .layout{grid-template-columns:1fr;gap:0}
+ .toc{display:none}
+}
+@media (max-width:760px){
+ .nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:stretch;padding:12px 24px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
+ .nav.open{display:flex}
+ .nav .btn{margin:8px 0 0;justify-content:center}
+ .menu-toggle{display:block}
+ .cards,.cards.three,.methods,.timeline,.steps,.receipt{grid-template-columns:1fr}
+ .cta-band{flex-direction:column;align-items:flex-start;padding:32px;margin:20px 16px 60px}
+ footer .cols{grid-template-columns:1fr}
+ .row2{grid-template-columns:1fr 1fr}
+ .stat .v{font-size:24px}
+ .layout{padding-top:56px}
+ .hero{padding:48px 0 110px}
+ .calc{padding:20px}
+ .stats .grid{gap:12px}
+ .stat{padding:18px}
+ .hero-ctas{flex-direction:column}
+ .hero-ctas .btn{justify-content:center}
+ .result .legend{grid-template-columns:1fr}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -62,8 +276,7 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;font
  "headline":"Relocation Bonus Tax 2026: Rates, Calculator & How to Keep More",
  "datePublished":"2026-12-20",
  "dateModified":"2026-12-20",
- "inLanguage":"en-US",
- "mainEntityOfPage":"index.html"
+ "inLanguage":"en-US"
 }
 </script>
 <script type="application/ld+json">
@@ -73,230 +286,387 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;font
  "mainEntity":[
   {"@type":"Question","name":"Is a relocation bonus taxable?","acceptedAnswer":{"@type":"Answer","text":"Yes. A relocation bonus is taxable income. The IRS treats it as supplemental wages, so it is subject to federal income tax, Social Security, Medicare and, in most states, state income tax. It appears in Box 1 of your W-2."}},
   {"@type":"Question","name":"What is the tax rate on a relocation bonus?","acceptedAnswer":{"@type":"Answer","text":"Most employers withhold a flat 22% federal income tax on a relocation bonus (37% on supplemental wages above $1 million in a year), plus 6.2% Social Security and 1.45% Medicare, plus state tax. Your real tax is settled at your marginal rate when you file."}},
+  {"@type":"Question","name":"Why was so much taken out of my relocation bonus?","acceptedAnswer":{"@type":"Answer","text":"Withholding on a bonus combines 22% federal, 7.65% FICA and state tax, often 30–40% in total. If payroll used the aggregate method, withholding can be even higher. Any excess comes back as a refund when you file."}},
   {"@type":"Question","name":"Can I deduct moving expenses in 2026?","acceptedAnswer":{"@type":"Answer","text":"Not on your federal return, unless you are an active-duty member of the Armed Forces moving under military orders or, starting in 2026, a qualifying member of the intelligence community. The One Big Beautiful Bill Act made the suspension of the moving expense deduction permanent. Some states still allow it."}},
+  {"@type":"Question","name":"Is a relocation reimbursement taxed differently from a lump-sum bonus?","acceptedAnswer":{"@type":"Answer","text":"For most civilian employees, no. Since 2018, reimbursements and direct payments to movers are also taxable wages. The difference is how much you control: a lump sum is yours to spend, while reimbursements and direct-billed services are still taxed but tied to actual moving costs."}},
   {"@type":"Question","name":"What is a relocation tax gross-up?","acceptedAnswer":{"@type":"Answer","text":"A gross-up is extra money an employer adds so that, after withholding, you net the full promised amount. Net amount divided by (1 minus the combined tax rate) gives the grossed-up payment."}},
-  {"@type":"Question","name":"Do I get the tax back if I have to repay a relocation bonus?","acceptedAnswer":{"@type":"Answer","text":"If you repay in the same calendar year, your employer should reduce your W-2 wages so you are not taxed on it. If you repay in a later year, you can deduct the repayment; for amounts over $3,000 the claim-of-right rule (IRC Section 1341) lets you take a deduction or a credit, whichever is better. Overpaid Social Security and Medicare are recovered through the employer or Form 843."}},
-  {"@type":"Question","name":"Is a relocation reimbursement taxed differently from a lump-sum bonus?","acceptedAnswer":{"@type":"Answer","text":"For most civilian employees, no. Since 2018, reimbursements and direct payments to movers are also taxable wages. The difference is how much you control: a lump sum is yours to spend, while reimbursements and direct-billed services are still taxed but tied to actual moving costs."}}
+  {"@type":"Question","name":"Do I get the tax back if I have to repay a relocation bonus?","acceptedAnswer":{"@type":"Answer","text":"If you repay in the same calendar year, your employer should reduce your W-2 wages so you are not taxed on it. If you repay in a later year, for amounts over $3,000 the claim-of-right rule (IRC Section 1341) lets you take a deduction or a credit, whichever is better. Overpaid Social Security and Medicare are recovered through the employer or Form 843."}},
+  {"@type":"Question","name":"Does a relocation bonus count toward my 401(k) match?","acceptedAnswer":{"@type":"Answer","text":"It depends on your plan's definition of compensation. Many plans exclude relocation payments from eligible pay; check your summary plan description."}},
+  {"@type":"Question","name":"Is a relocation bonus taxed for international moves?","acceptedAnswer":{"@type":"Answer","text":"US citizens and green card holders are taxed on worldwide income, so a relocation bonus for a move abroad is still US-taxable. It may qualify for the Foreign Earned Income Exclusion or foreign tax credits depending on where the work is performed."}}
  ]
 }
 </script>
 </head>
 <body>
 
-<header class="top">
- <div class="wrap">
-  <a class="brand" href="#">Relocation Bonus Tax</a>
-  <nav>
-   <a href="#calculator">Calculator</a>
-   <a href="#rates">Rates</a>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7h7M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5v3M8.5 18h.01M12 18h.01"/></symbol>
+ <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/></symbol>
+ <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7a2 2 0 012-2h11v4"/><rect x="4" y="7" width="16" height="12" rx="2.5"/><path d="M16 13h.01"/></symbol>
+ <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+ <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></symbol>
+ <symbol id="i-building" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01M11 21v-3h2v3"/></symbol>
+ <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+ <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></symbol>
+ <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+ <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .5c0 1.7-2.5 2-2.5 3.5M12 17h.01"/></symbol>
+ <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5h.01"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol>
+ <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+ <symbol id="i-gross" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="site-header">
+ <div class="container">
+  <a class="logo" href="#top"><span class="logo-mark"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>Relocation<span>Tax</span></a>
+  <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><svg class="i"><use href="#i-menu"/></svg></button>
+  <nav class="nav">
+   <a href="#rates">Tax rates</a>
+   <a href="#grossup">Gross-up</a>
+   <a href="#state">State tax</a>
    <a href="#repay">Repayment</a>
    <a href="#faq">FAQ</a>
+   <a class="btn btn-green" href="#calculator">Calculator</a>
   </nav>
  </div>
 </header>
 
-<main class="wrap">
+<section class="hero" id="top">
+ <div class="container">
+  <div>
+   <div class="pill"><span class="dot"></span>Updated for the 2026 tax year</div>
+   <h1>Relocation Bonus Tax: How Your <em>Moving Bonus</em> Is Taxed in 2026</h1>
+   <p class="lede">Got a relocation bonus? See how much you actually keep, why the withholding looks so high, and the moves that put more of it back in your pocket.</p>
+   <ul class="checks">
+    <li><span class="ck"><svg><use href="#i-check"/></svg></span>22% federal + 7.65% FICA + state tax, explained line by line</li>
+    <li><span class="ck"><svg><use href="#i-check"/></svg></span>Gross-up, reimbursement and lump-sum packages compared</li>
+    <li><span class="ck"><svg><use href="#i-check"/></svg></span>What happens to the tax if you have to pay the bonus back</li>
+   </ul>
+   <div class="hero-ctas">
+    <a class="btn btn-green" href="#calculator">Calculate my take-home <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
+    <a class="btn btn-ghost" href="#rates">See 2026 rates</a>
+   </div>
+   <div class="meta-row">
+    <span><svg class="i"><use href="#i-cal"/></svg>Updated Dec 20, 2026</span>
+    <span><svg class="i"><use href="#i-shield"/></svg>Based on IRS Pub. 15 &amp; OBBBA</span>
+   </div>
+  </div>
 
-<section class="hero">
- <h1>Relocation Bonus Tax: How Your Moving Bonus Is Taxed in 2026</h1>
- <p class="lede">You got a relocation bonus. Here is how much of it you keep, why the withholding looks so high, and what you can still do about it.</p>
- <p class="updated">Updated December 20, 2026 · US federal and state rules for the 2026 tax year</p>
-
- <div class="answer">
-  <p><strong>Short answer:</strong> a relocation bonus is fully taxable. The IRS treats it as <strong>supplemental wages</strong>, so most employers withhold a flat <strong>22% federal income tax</strong>, <strong>7.65% FICA</strong> (6.2% Social Security + 1.45% Medicare) and your <strong>state income tax</strong>. Expect to take home roughly <strong>60–70%</strong> of a lump-sum relocation bonus. Since the One Big Beautiful Bill Act (2025), civilian employees can no longer deduct moving costs on their federal return, permanently.</p>
+  <!-- Calculator -->
+  <div class="calc" id="calculator">
+   <div class="calc-head">
+    <h2>Relocation bonus tax calculator</h2>
+    <span class="badge">2026</span>
+   </div>
+   <div class="seg" role="tablist">
+    <button role="tab" aria-selected="true" data-mode="net">Take-home pay</button>
+    <button role="tab" aria-selected="false" data-mode="gross">Gross-up</button>
+   </div>
+   <div class="field">
+    <label for="amount" id="amountLabel">Relocation bonus (gross)</label>
+    <div class="input has-pre"><span class="pre">$</span><input type="number" id="amount" value="10000" min="0" step="500" inputmode="decimal"></div>
+   </div>
+   <div class="row2">
+    <div class="field">
+     <label for="state">State rate</label>
+     <div class="input"><input type="number" id="state" value="5" min="0" max="15" step="0.1" inputmode="decimal"><span class="suf">%</span></div>
+    </div>
+    <div class="field">
+     <label for="local">Local rate</label>
+     <div class="input"><input type="number" id="local" value="0" min="0" max="10" step="0.1" inputmode="decimal"><span class="suf">%</span></div>
+    </div>
+   </div>
+   <div class="toggles">
+    <label class="toggle"><input type="checkbox" id="ssCap">Wages already over $184,500 (SS cap)</label>
+    <label class="toggle"><input type="checkbox" id="addlMed">Wages already over $200,000 (+0.9% Medicare)</label>
+    <label class="toggle"><input type="checkbox" id="million">Supplemental wages over $1M (37%)</label>
+   </div>
+   <div class="result" aria-live="polite">
+    <div class="lbl" id="resLabel">Estimated take-home</div>
+    <div class="big" id="resBig">$0</div>
+    <div class="sub" id="resSub"></div>
+    <div class="bar" id="bar"></div>
+    <div class="legend" id="legend"></div>
+   </div>
+   <p class="calc-note">Estimate using the flat-rate supplemental method. Withholding is not your final tax; it is settled at your marginal rate when you file. Use 0% for no-income-tax states.</p>
+  </div>
  </div>
 </section>
 
-<nav class="toc" aria-label="Contents">
- <strong>On this page</strong>
- <ol>
-  <li><a href="#calculator">Relocation bonus tax calculator</a></li>
-  <li><a href="#taxable">Is a relocation bonus taxable?</a></li>
-  <li><a href="#rates">Relocation bonus tax rates for 2026</a></li>
-  <li><a href="#example">Worked example: a $10,000 relocation bonus</a></li>
-  <li><a href="#types">Lump sum vs. reimbursement vs. direct billing</a></li>
-  <li><a href="#grossup">Tax gross-ups explained</a></li>
-  <li><a href="#deduction">Can you deduct moving expenses in 2026?</a></li>
-  <li><a href="#state">State taxes on relocation bonuses</a></li>
-  <li><a href="#repay">Repaying a relocation bonus (clawbacks)</a></li>
-  <li><a href="#reduce">How to reduce the tax on a relocation bonus</a></li>
-  <li><a href="#faq">FAQ</a></li>
- </ol>
-</nav>
+<section class="stats">
+ <div class="container">
+  <div class="grid">
+   <div class="stat"><div class="ic c-blue"><svg class="i"><use href="#i-percent"/></svg></div><div class="v">22%</div><div class="k">Federal withholding on bonuses up to $1M</div></div>
+   <div class="stat"><div class="ic c-violet"><svg class="i"><use href="#i-shield"/></svg></div><div class="v">7.65%</div><div class="k">Social Security + Medicare (FICA)</div></div>
+   <div class="stat"><div class="ic c-amber"><svg class="i"><use href="#i-trend"/></svg></div><div class="v">$184,500</div><div class="k">2026 Social Security wage base</div></div>
+   <div class="stat"><div class="ic c-green"><svg class="i"><use href="#i-wallet"/></svg></div><div class="v">60–70%</div><div class="k">Typical take-home of a lump sum</div></div>
+  </div>
+ </div>
+</section>
 
-<!-- CALCULATOR -->
-<h2 id="calculator">Relocation bonus tax calculator</h2>
-<p>Estimate the withholding on your relocation bonus, or work out how big a grossed-up payment has to be to net a target amount. The calculator uses the 2026 flat supplemental rate method most payroll systems use.</p>
+<div class="layout">
+ <aside class="toc">
+  <div class="toc-card">
+   <h4>On this page</h4>
+   <ol>
+    <li><a href="#taxable">Is it taxable?</a></li>
+    <li><a href="#rates">2026 tax rates</a></li>
+    <li><a href="#example">$10,000 example</a></li>
+    <li><a href="#types">Package types</a></li>
+    <li><a href="#grossup">Gross-ups</a></li>
+    <li><a href="#deduction">Moving deduction</a></li>
+    <li><a href="#state">State taxes</a></li>
+    <li><a href="#repay">Repayment</a></li>
+    <li><a href="#reduce">Reduce the tax</a></li>
+    <li><a href="#faq">FAQ</a></li>
+   </ol>
+  </div>
+  <div class="toc-cta">
+   <strong>Run your numbers</strong>
+   See your take-home or the gross-up you should ask for.
+   <a class="btn btn-green" href="#calculator">Open calculator</a>
+  </div>
+ </aside>
 
-<div class="calc">
- <div class="tabs" role="tablist">
-  <button role="tab" aria-selected="true" data-mode="net">What will I take home?</button>
-  <button role="tab" aria-selected="false" data-mode="gross">Gross-up for a target net</button>
- </div>
- <div class="grid">
-  <div>
-   <label for="amount" id="amountLabel">Relocation bonus (gross)</label>
-   <input type="number" id="amount" value="10000" min="0" step="100" inputmode="decimal">
+ <article>
+  <div class="answer">
+   <h2>Short answer</h2>
+   <p>A relocation bonus is <strong>fully taxable</strong>. The IRS treats it as <strong>supplemental wages</strong>, so most employers withhold a flat <strong>22% federal income tax</strong>, <strong>7.65% FICA</strong> and your <strong>state income tax</strong>. Expect to take home roughly <strong>60–70%</strong> of a lump-sum relocation bonus. Since the One Big Beautiful Bill Act (2025), civilian employees can no longer deduct moving costs on their federal return, permanently.</p>
   </div>
-  <div>
-   <label for="state">State supplemental tax rate, %</label>
-   <input type="number" id="state" value="5" min="0" max="15" step="0.01" inputmode="decimal">
-  </div>
-  <div>
-   <label for="local">Local / city tax rate, %</label>
-   <input type="number" id="local" value="0" min="0" max="10" step="0.01" inputmode="decimal">
-  </div>
- </div>
- <div class="grid" style="margin-top:14px">
-  <label class="check"><input type="checkbox" id="ssCap"> My 2026 wages are already over the $184,500 Social Security wage base</label>
-  <label class="check"><input type="checkbox" id="addlMed"> My 2026 wages are already over $200,000 (adds 0.9% Medicare)</label>
-  <label class="check"><input type="checkbox" id="million"> My supplemental wages this year are over $1 million (37% federal)</label>
- </div>
- <div class="result" aria-live="polite">
-  <div id="headline"></div>
-  <table id="breakdown"></table>
- </div>
- <p style="font-size:14px;color:var(--muted);margin:0">Estimate only. Withholding is not your final tax: your actual liability is settled on your return at your marginal rate. Use 0% for states without income tax.</p>
+
+  <!-- TAXABLE -->
+  <section class="section" id="taxable">
+   <div class="sec-head"><div class="sec-ic c-green"><svg class="i"><use href="#i-help"/></svg></div><div class="eyebrow">The basics</div></div>
+   <h2>Is a relocation bonus taxable?</h2>
+   <p class="lead">Yes. Every form of relocation money a civilian employee receives is taxable income in 2026, whether or not you ever see the cash.</p>
+   <div class="cards">
+    <div class="card"><div class="ic c-green"><svg class="i"><use href="#i-wallet"/></svg></div><h4>Lump-sum bonuses</h4><p>One cash payment through payroll, taxed as supplemental wages.</p><span class="tag red">Taxable</span></div>
+    <div class="card"><div class="ic c-blue"><svg class="i"><use href="#i-receipt"/></svg></div><h4>Reimbursements</h4><p>Movers, travel, temporary housing, storage and house-hunting trips you are paid back for.</p><span class="tag red">Taxable</span></div>
+    <div class="card"><div class="ic c-violet"><svg class="i"><use href="#i-truck"/></svg></div><h4>Direct-billed services</h4><p>Costs your employer pays straight to a mover, hotel or relocation firm on your behalf.</p><span class="tag red">Taxable</span></div>
+    <div class="card"><div class="ic c-amber"><svg class="i"><use href="#i-home"/></svg></div><h4>Home-sale assistance</h4><p>Closing-cost help, lease-break payments and loss-on-sale protection.</p><span class="tag red">Taxable</span></div>
+   </div>
+   <p>All of it is reported as wages in Box 1 of your Form W-2 and is subject to Social Security and Medicare. Before 2018, qualified moving reimbursements were tax-free; the Tax Cuts and Jobs Act suspended that, and the <strong>One Big Beautiful Bill Act</strong>, signed July 4, 2025, made the change permanent.</p>
+   <div class="callout info"><svg class="i"><use href="#i-info"/></svg><p><strong>Exceptions:</strong> active-duty members of the U.S. Armed Forces moving under a permanent change of station, and (from tax years beginning after December 31, 2025) certain intelligence community employees and new appointees moving because of a change in assignment. For them, qualified moving reimbursements can still be excluded from income.</p></div>
+  </section>
+
+  <!-- RATES -->
+  <section class="section" id="rates">
+   <div class="sec-head"><div class="sec-ic c-blue"><svg class="i"><use href="#i-percent"/></svg></div><div class="eyebrow">2026 rates</div></div>
+   <h2>Relocation bonus tax rates for 2026</h2>
+   <p class="lead">Because a relocation bonus is a supplemental wage, payroll does not apply your W-4 the usual way. Your employer chooses one of two federal withholding methods.</p>
+   <div class="methods">
+    <div class="method pop"><span class="ribbon">Most common</span><h4>Percentage (flat-rate) method</h4><p>The bonus is paid or identified separately and a flat 22% federal rate is withheld, regardless of your W-4.</p></div>
+    <div class="method"><h4>Aggregate method</h4><p>The bonus is added to a regular paycheck and withheld as if you earned that amount every period. This often over-withholds even more.</p></div>
+   </div>
+   <div class="table-wrap">
+    <table>
+     <thead><tr><th>Tax</th><th class="num">2026 rate</th><th>Applies to</th></tr></thead>
+     <tbody>
+      <tr><td><strong>Federal income tax</strong></td><td class="num"><span class="rate hl">22%</span></td><td>Supplemental wages up to $1 million in the year</td></tr>
+      <tr><td><strong>Federal income tax (mandatory)</strong></td><td class="num"><span class="rate">37%</span></td><td>Supplemental wages above $1 million</td></tr>
+      <tr><td><strong>Social Security</strong></td><td class="num"><span class="rate">6.2%</span></td><td>Until 2026 wages reach $184,500</td></tr>
+      <tr><td><strong>Medicare</strong></td><td class="num"><span class="rate">1.45%</span></td><td>All wages, no cap</td></tr>
+      <tr><td><strong>Additional Medicare</strong></td><td class="num"><span class="rate">0.9%</span></td><td>Wages above $200,000</td></tr>
+      <tr><td><strong>State income tax</strong></td><td class="num"><span class="rate">0–~11%</span></td><td>Many states publish a flat supplemental rate</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <div class="callout warn"><svg class="i"><use href="#i-alert"/></svg><p><strong>Withholding ≠ tax owed.</strong> The 22% is a prepayment. When you file, the bonus is added to your other income and taxed at your marginal bracket. In the 10% or 12% bracket you will likely get some back; at 24% or higher you may owe a little more.</p></div>
+   <h3>2026 federal income tax brackets</h3>
+   <div class="table-wrap">
+    <table>
+     <thead><tr><th class="num">Rate</th><th class="num">Single</th><th class="num">Married filing jointly</th></tr></thead>
+     <tbody>
+      <tr><td class="num"><span class="rate">10%</span></td><td class="num">$0 – $12,400</td><td class="num">$0 – $24,800</td></tr>
+      <tr><td class="num"><span class="rate">12%</span></td><td class="num">$12,401 – $50,400</td><td class="num">$24,801 – $100,800</td></tr>
+      <tr><td class="num"><span class="rate hl">22%</span></td><td class="num">$50,401 – $105,700</td><td class="num">$100,801 – $211,400</td></tr>
+      <tr><td class="num"><span class="rate">24%</span></td><td class="num">$105,701 – $201,775</td><td class="num">$211,401 – $403,550</td></tr>
+      <tr><td class="num"><span class="rate">32%</span></td><td class="num">$201,776 – $256,225</td><td class="num">$403,551 – $512,450</td></tr>
+      <tr><td class="num"><span class="rate">35%</span></td><td class="num">$256,226 – $640,600</td><td class="num">$512,451 – $768,700</td></tr>
+      <tr><td class="num"><span class="rate">37%</span></td><td class="num">over $640,600</td><td class="num">over $768,700</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <p class="caption">Taxable income after the 2026 standard deduction ($16,100 single, $32,200 married filing jointly).</p>
+  </section>
+
+  <!-- EXAMPLE -->
+  <section class="section" id="example">
+   <div class="sec-head"><div class="sec-ic c-violet"><svg class="i"><use href="#i-calc"/></svg></div><div class="eyebrow">Worked example</div></div>
+   <h2>Tax on a $10,000 relocation bonus</h2>
+   <p class="lead">An employee in a state with a 5% supplemental rate gets a $10,000 lump-sum relocation bonus, paid separately with the flat-rate method.</p>
+   <div class="receipt">
+    <div class="lines">
+     <div class="line"><span>Gross relocation bonus</span><span><strong>$10,000</strong></span></div>
+     <div class="line"><span>Federal income tax (22%)</span><span class="neg">−$2,200</span></div>
+     <div class="line"><span>Social Security (6.2%)</span><span class="neg">−$620</span></div>
+     <div class="line"><span>Medicare (1.45%)</span><span class="neg">−$145</span></div>
+     <div class="line"><span>State income tax (5%)</span><span class="neg">−$500</span></div>
+     <div class="line total"><span>Take-home</span><span>$6,535</span></div>
+    </div>
+    <div class="viz">
+     <div class="donut"><div><span><b>65%</b><small>you keep</small></span></div></div>
+     <div class="legend">
+      <div><span><i class="sw" style="background:#10b981"></i>Take-home</span><b>$6,535</b></div>
+      <div><span><i class="sw" style="background:#3b82f6"></i>Federal</span><b>$2,200</b></div>
+      <div><span><i class="sw" style="background:#8b5cf6"></i>FICA</span><b>$765</b></div>
+      <div><span><i class="sw" style="background:#f59e0b"></i>State</span><b>$500</b></div>
+     </div>
+    </div>
+   </div>
+   <p>The same bonus in a no-income-tax state such as Texas or Florida nets <strong>$7,035</strong>. At filing time, an employee in the 24% bracket owes about $200 more federal tax on the bonus; one in the 12% bracket gets about $1,000 back.</p>
+  </section>
+
+  <!-- TYPES -->
+  <section class="section" id="types">
+   <div class="sec-head"><div class="sec-ic c-amber"><svg class="i"><use href="#i-truck"/></svg></div><div class="eyebrow">Package types</div></div>
+   <h2>Lump sum vs. reimbursement vs. direct billing</h2>
+   <p class="lead">All three are taxed. They differ in flexibility and in who absorbs the tax.</p>
+   <div class="cards three">
+    <div class="card"><div class="ic c-green"><svg class="i"><use href="#i-wallet"/></svg></div><h4>Lump-sum bonus</h4><p>One cash payment you can spend however you like. Taxed as supplemental wages.</p><span class="tag amber">You pay the tax unless grossed up</span></div>
+    <div class="card"><div class="ic c-blue"><svg class="i"><use href="#i-receipt"/></svg></div><h4>Reimbursement</h4><p>You pay movers and other costs, submit receipts and get repaid. Added to W-2 wages.</p><span class="tag amber">Usually you; some employers gross up</span></div>
+    <div class="card"><div class="ic c-violet"><svg class="i"><use href="#i-building"/></svg></div><h4>Direct billing</h4><p>Employer or a relocation firm pays vendors directly. The value is imputed income.</p><span class="tag green">Often employer, via gross-up</span></div>
+   </div>
+   <div class="callout warn"><svg class="i"><use href="#i-alert"/></svg><p><strong>Watch out for imputed income.</strong> With direct billing you never see the cash, but the cost still lands on your W-2 and payroll withholds tax from your regular paychecks. A $15,000 managed move without a gross-up can quietly cost you $4,000+ in tax.</p></div>
+  </section>
+
+  <!-- GROSSUP -->
+  <section class="section" id="grossup">
+   <div class="sec-head"><div class="sec-ic c-green"><svg class="i"><use href="#i-gross"/></svg></div><div class="eyebrow">Tax assistance</div></div>
+   <h2>Relocation tax gross-ups explained</h2>
+   <p class="lead">A <strong>gross-up</strong> is extra pay an employer adds so that, after withholding, you are left with the full promised amount.</p>
+   <div class="formula">
+    <div class="f">Grossed-up payment = <span>Net amount</span> ÷ (1 − <span>combined tax rate</span>)</div>
+    <div class="ex">To net <b>$10,000</b> at 34.65% combined (22% + 7.65% + 5% state): $10,000 ÷ 0.6535 = <b>$15,302</b></div>
+   </div>
+   <p>The gross-up itself is taxable too, which is why the result is more than just adding 34.65% on top.</p>
+   <div class="cards three">
+    <div class="card"><h4>Flat-rate gross-up</h4><p>Uses supplemental rates (22% federal + FICA + state). Simple and most common.</p></div>
+    <div class="card"><h4>Marginal gross-up</h4><p>Based on your actual tax bracket. More accurate for high earners.</p></div>
+    <div class="card"><h4>True-up</h4><p>Recalculated after year-end from your real return. Most precise, slowest.</p></div>
+   </div>
+   <div class="callout tip"><svg class="i"><use href="#i-bulb"/></svg><p><strong>Negotiating tip:</strong> ask which gross-up method is used and whether state and local taxes are included. A federal-only gross-up can leave you short by hundreds or thousands of dollars.</p></div>
+  </section>
+
+  <!-- DEDUCTION -->
+  <section class="section" id="deduction">
+   <div class="sec-head"><div class="sec-ic c-rose"><svg class="i"><use href="#i-receipt"/></svg></div><div class="eyebrow">Deductions</div></div>
+   <h2>Can you deduct moving expenses in 2026?</h2>
+   <p class="lead"><strong>On your federal return: no</strong>, for nearly everyone. The moving expense deduction (IRC §217) and the exclusion for qualified moving reimbursements (IRC §132(g)) were suspended for 2018–2025, then permanently eliminated for civilians by the One Big Beautiful Bill Act.</p>
+   <div class="timeline">
+    <div class="tl"><div class="when" style="color:var(--green-d)">Still qualifies</div><h4>Federal deduction available</h4><ul><li><strong>Active-duty military</strong> moving under orders for a permanent change of station (Form 3903)</li><li><strong>Intelligence community</strong> employees and new appointees (not in the Armed Forces) moving because of a change in assignment, for tax years beginning after Dec 31, 2025</li></ul></div>
+    <div class="tl"><div class="when" style="color:#d97706">Check your state</div><h4>State deduction may apply</h4><ul><li>Some states never adopted the federal suspension</li><li>California, New York, Pennsylvania, Massachusetts, Arkansas and Hawaii, among others, have allowed a moving deduction or exclusion</li><li>Confirm with your state revenue department before filing</li></ul></div>
+   </div>
+  </section>
+
+  <!-- STATE -->
+  <section class="section" id="state">
+   <div class="sec-head"><div class="sec-ic c-blue"><svg class="i"><use href="#i-map"/></svg></div><div class="eyebrow">State tax</div></div>
+   <h2>State taxes on relocation bonuses</h2>
+   <p class="lead">State tax is where relocation bonuses get complicated, because you may owe tax to <em>two</em> states in the year you move.</p>
+   <h3>No state income tax on wages</h3>
+   <div class="chips">
+    <span class="chip"><b>AK</b>Alaska</span><span class="chip"><b>FL</b>Florida</span><span class="chip"><b>NV</b>Nevada</span><span class="chip"><b>NH</b>New Hampshire</span><span class="chip"><b>SD</b>South Dakota</span><span class="chip"><b>TN</b>Tennessee</span><span class="chip"><b>TX</b>Texas</span><span class="chip"><b>WA</b>Washington</span><span class="chip"><b>WY</b>Wyoming</span>
+   </div>
+   <div class="cards">
+    <div class="card"><div class="ic c-blue"><svg class="i"><use href="#i-percent"/></svg></div><h4>Flat supplemental rates</h4><p>Many states publish a flat supplemental withholding rate, similar to the federal 22%. Others use their regular withholding tables.</p></div>
+    <div class="card"><div class="ic c-violet"><svg class="i"><use href="#i-map"/></svg></div><h4>Which state taxes it?</h4><p>Generally the state where you do the work the bonus relates to. A bonus paid before your start date may be sourced to the old state, the new one, or split.</p></div>
+    <div class="card"><div class="ic c-amber"><svg class="i"><use href="#i-receipt"/></svg></div><h4>Part-year returns</h4><p>In the move year you usually file part-year resident returns in both states and claim a credit for tax paid to the other state.</p></div>
+    <div class="card"><div class="ic c-green"><svg class="i"><use href="#i-cal"/></svg></div><h4>Timing matters</h4><p>Moving from a high-tax to a no-tax state? When the bonus is paid relative to your residency date can change the state bill. Ask HR.</p></div>
+   </div>
+  </section>
+
+  <!-- REPAY -->
+  <section class="section" id="repay">
+   <div class="sec-head"><div class="sec-ic c-rose"><svg class="i"><use href="#i-undo"/></svg></div><div class="eyebrow">Clawbacks</div></div>
+   <h2>Repaying a relocation bonus</h2>
+   <p class="lead">Most relocation agreements require you to pay back some or all of the bonus if you leave within 12–24 months. The tax treatment depends on <strong>when</strong> you repay.</p>
+   <div class="timeline">
+    <div class="tl"><div class="when" style="color:var(--green-d)">Same calendar year</div><h4>Straightforward</h4><ul><li>Employer reduces Box 1, Social Security and Medicare wages on your W-2</li><li>Employee FICA is refunded</li><li>Many agreements ask for the <em>net</em> (after-tax) amount; others require the full gross, so read the contract</li></ul></div>
+    <div class="tl"><div class="when" style="color:#d97706">A later year</div><h4>More complicated</h4><ul><li><strong>$3,000 or less:</strong> generally a miscellaneous itemized deduction, which is not allowed, so the income tax is usually lost</li><li><strong>Over $3,000:</strong> the claim-of-right rule (IRC §1341) lets you take a deduction or a credit, whichever is better</li><li><strong>FICA:</strong> ask for a Form W-2c refund, or claim it on Form 843</li></ul></div>
+   </div>
+   <div class="callout tip"><svg class="i"><use href="#i-bulb"/></svg><p><strong>Before signing:</strong> negotiate a pro-rated clawback (for example, 1/12 forgiven for each month worked) and a repayment based on the net amount you actually received.</p></div>
+  </section>
+
+  <!-- REDUCE -->
+  <section class="section" id="reduce">
+   <div class="sec-head"><div class="sec-ic c-green"><svg class="i"><use href="#i-trend"/></svg></div><div class="eyebrow">Keep more</div></div>
+   <h2>How to reduce the tax on a relocation bonus</h2>
+   <div class="steps">
+    <div class="step"><h4>Negotiate a gross-up</h4><p>The most valuable ask. Make sure it covers state and local tax, not just federal.</p></div>
+    <div class="step"><h4>Ask for direct billing or a higher salary</h4><p>If the company refuses a gross-up, at least have the full cost of services covered.</p></div>
+    <div class="step"><h4>Time the payment</h4><p>A bonus in a lower-income year, such as one with months off between jobs, is taxed at a lower marginal rate.</p></div>
+    <div class="step"><h4>Raise 401(k) deferrals</h4><p>If your plan allows deferrals from bonuses, this lowers federal and most state taxable income.</p></div>
+    <div class="step"><h4>Check state deductions</h4><p>Claim moving expenses in states that still allow them.</p></div>
+    <div class="step"><h4>Review your withholding</h4><p>Use the IRS Tax Withholding Estimator after a large bonus so you are not surprised in April.</p></div>
+    <div class="step"><h4>Keep every receipt</h4><p>Needed for state returns, reimbursements and any later clawback dispute.</p></div>
+    <div class="step"><h4>Read the repayment clause</h4><p>Net vs. gross repayment and pro-rating can be worth thousands if plans change.</p></div>
+   </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+   <div class="sec-head"><div class="sec-ic c-slate"><svg class="i"><use href="#i-help"/></svg></div><div class="eyebrow">FAQ</div></div>
+   <h2>Relocation bonus tax FAQ</h2>
+   <details open><summary>Is a relocation bonus taxable?</summary><p>Yes. A relocation bonus is taxable income. The IRS treats it as supplemental wages, so it is subject to federal income tax, Social Security, Medicare and, in most states, state income tax. It appears in Box 1 of your W-2.</p></details>
+   <details><summary>What is the tax rate on a relocation bonus?</summary><p>Most employers withhold a flat 22% federal income tax (37% above $1 million of supplemental wages in a year), plus 6.2% Social Security and 1.45% Medicare, plus state tax. Your real tax is settled at your marginal rate when you file.</p></details>
+   <details><summary>Why was so much taken out of my relocation bonus?</summary><p>Withholding on a bonus combines 22% federal, 7.65% FICA and state tax, often 30–40% in total. If payroll used the aggregate method, the system treated your bonus paycheck as if you earned that much every period, pushing withholding even higher. Any excess comes back as a refund when you file.</p></details>
+   <details><summary>Can I deduct moving expenses in 2026?</summary><p>Not on your federal return, unless you are active-duty military moving under orders or, starting in 2026, a qualifying member of the intelligence community. Some states still allow a deduction.</p></details>
+   <details><summary>Is a relocation reimbursement taxed differently from a lump-sum bonus?</summary><p>For most civilian employees, no. Reimbursements and direct payments to movers are taxable wages too. The difference is flexibility: a lump sum is yours to spend, while reimbursements are tied to actual costs.</p></details>
+   <details><summary>What is a relocation tax gross-up?</summary><p>Extra money an employer adds so that, after withholding, you net the full promised amount. Net amount ÷ (1 − combined tax rate) gives the grossed-up payment.</p></details>
+   <details><summary>Do I get the tax back if I repay a relocation bonus?</summary><p>If you repay in the same calendar year, your employer reduces your W-2 wages. If you repay in a later year and the amount is over $3,000, the claim-of-right rule (IRC §1341) lets you take a deduction or a credit. Overpaid FICA is recovered through the employer or Form 843.</p></details>
+   <details><summary>Does a relocation bonus count toward my 401(k) match?</summary><p>It depends on your plan's definition of compensation. Many plans exclude relocation payments from eligible pay; check your summary plan description.</p></details>
+   <details><summary>Is a relocation bonus taxed for international moves?</summary><p>US citizens and green card holders are taxed on worldwide income, so a relocation bonus for a move abroad is still US-taxable. It may qualify for the Foreign Earned Income Exclusion or foreign tax credits depending on where the work is performed. Inbound employees moving to the US are generally taxed on it as US-source wages.</p></details>
+  </section>
+ </article>
 </div>
 
-<!-- TAXABLE -->
-<h2 id="taxable">Is a relocation bonus taxable?</h2>
-<p>Yes. Every form of relocation money a civilian employee receives is taxable income in 2026. That includes:</p>
-<ul class="tight">
- <li><strong>Lump-sum relocation bonuses</strong> paid through payroll</li>
- <li><strong>Reimbursements</strong> for movers, travel, temporary housing, storage or house-hunting trips</li>
- <li><strong>Direct-billed services</strong> the employer pays straight to a moving company, hotel or relocation firm on your behalf</li>
- <li><strong>Home-sale assistance</strong>, closing-cost help and lease-break payments</li>
-</ul>
-<p>All of it is reported as wages in Box 1 of your Form W-2 and is subject to Social Security and Medicare. Before 2018, qualified moving expense reimbursements were tax-free; the Tax Cuts and Jobs Act suspended that, and the <strong>One Big Beautiful Bill Act</strong>, signed July 4, 2025, made the change permanent.</p>
-<p><strong>Exceptions:</strong> active-duty members of the U.S. Armed Forces moving under a permanent change of station, and (from tax years beginning after December 31, 2025) certain employees and new appointees of the intelligence community who move because of a change in assignment. For them, qualified moving reimbursements can still be excluded from income.</p>
-
-<!-- RATES -->
-<h2 id="rates">Relocation bonus tax rates for 2026</h2>
-<p>Because a relocation bonus is a supplemental wage, payroll does not use your W-4 the normal way. Your employer picks one of two federal withholding methods:</p>
-<h3>1. Percentage (flat-rate) method — used by most employers</h3>
-<p>The bonus is paid separately or identified separately, and a flat rate is withheld:</p>
-<table>
- <tr><th>Tax</th><th class="num">2026 rate</th><th>Notes</th></tr>
- <tr><td>Federal income tax</td><td class="num">22%</td><td>On supplemental wages up to $1 million in the calendar year</td></tr>
- <tr><td>Federal income tax (mandatory)</td><td class="num">37%</td><td>On supplemental wages above $1 million</td></tr>
- <tr><td>Social Security</td><td class="num">6.2%</td><td>Until your 2026 wages reach $184,500</td></tr>
- <tr><td>Medicare</td><td class="num">1.45%</td><td>No cap</td></tr>
- <tr><td>Additional Medicare</td><td class="num">0.9%</td><td>On wages above $200,000</td></tr>
- <tr><td>State income tax</td><td class="num">0%–~11%</td><td>Many states set their own flat supplemental rate</td></tr>
-</table>
-<h3>2. Aggregate method</h3>
-<p>The bonus is added to a regular paycheck and withholding is calculated as if you earned that combined amount every pay period. This often over-withholds even more, because the payroll system annualizes the inflated paycheck into a higher bracket.</p>
-<div class="note"><strong>Withholding ≠ tax owed.</strong> The 22% is a prepayment. When you file, the bonus is simply added to your other income and taxed at your marginal bracket. If your top bracket is 10% or 12%, you will likely get some of the withholding back; if it is 24% or higher, you may owe a bit more.</div>
-<h3>2026 federal income tax brackets (for reference)</h3>
-<table>
- <tr><th class="num">Rate</th><th class="num">Single</th><th class="num">Married filing jointly</th></tr>
- <tr><td class="num">10%</td><td class="num">$0 – $12,400</td><td class="num">$0 – $24,800</td></tr>
- <tr><td class="num">12%</td><td class="num">$12,401 – $50,400</td><td class="num">$24,801 – $100,800</td></tr>
- <tr><td class="num">22%</td><td class="num">$50,401 – $105,700</td><td class="num">$100,801 – $211,400</td></tr>
- <tr><td class="num">24%</td><td class="num">$105,701 – $201,775</td><td class="num">$211,401 – $403,550</td></tr>
- <tr><td class="num">32%</td><td class="num">$201,776 – $256,225</td><td class="num">$403,551 – $512,450</td></tr>
- <tr><td class="num">35%</td><td class="num">$256,226 – $640,600</td><td class="num">$512,451 – $768,700</td></tr>
- <tr><td class="num">37%</td><td class="num">over $640,600</td><td class="num">over $768,700</td></tr>
-</table>
-<p style="font-size:14px;color:var(--muted)">Taxable income after the 2026 standard deduction ($16,100 single, $32,200 married filing jointly).</p>
-
-<!-- EXAMPLE -->
-<h2 id="example">Worked example: tax on a $10,000 relocation bonus</h2>
-<p>An employee in a state with a 5% supplemental rate receives a $10,000 lump-sum relocation bonus, paid separately with the flat-rate method:</p>
-<table>
- <tr><th>Item</th><th class="num">Amount</th></tr>
- <tr><td>Gross relocation bonus</td><td class="num">$10,000</td></tr>
- <tr><td>Federal income tax (22%)</td><td class="num">−$2,200</td></tr>
- <tr><td>Social Security (6.2%)</td><td class="num">−$620</td></tr>
- <tr><td>Medicare (1.45%)</td><td class="num">−$145</td></tr>
- <tr><td>State income tax (5%)</td><td class="num">−$500</td></tr>
- <tr><th>Take-home</th><th class="num">$6,535</th></tr>
-</table>
-<p>The same bonus in a no-income-tax state such as Texas or Florida nets <strong>$7,035</strong>. At filing time, if this employee is in the 24% bracket, they owe about $200 more federal tax on the bonus; in the 12% bracket, about $1,000 comes back as a refund.</p>
-
-<!-- TYPES -->
-<h2 id="types">Lump sum vs. reimbursement vs. direct billing</h2>
-<p>Companies structure relocation packages in three main ways. Taxes apply to all of them, but they differ in flexibility and in who absorbs the tax.</p>
-<table>
- <tr><th>Package type</th><th>How it works</th><th>Taxed?</th><th>Who bears the tax</th></tr>
- <tr><td><strong>Lump-sum relocation bonus</strong></td><td>One cash payment, spend it however you like</td><td>Yes, as supplemental wages</td><td>You, unless grossed up</td></tr>
- <tr><td><strong>Reimbursement</strong></td><td>You pay movers etc., submit receipts, get repaid</td><td>Yes, added to W-2 wages</td><td>Usually you; some employers gross up</td></tr>
- <tr><td><strong>Direct billing / managed move</strong></td><td>Employer or relocation firm pays vendors directly</td><td>Yes, the value is imputed income</td><td>Often the employer, via gross-up</td></tr>
-</table>
-<p><strong>Watch out for imputed income.</strong> With direct billing you never see the cash, but the cost still lands on your W-2 and payroll withholds tax from your regular paychecks. A $15,000 managed move without a gross-up can quietly cost you $4,000+ in tax.</p>
-
-<!-- GROSSUP -->
-<h2 id="grossup">Relocation tax gross-ups explained</h2>
-<p>A <strong>gross-up</strong> (also called tax assistance) is extra pay an employer adds so that, after withholding, you are left with the full promised amount. The standard formula:</p>
-<p style="text-align:center;font-size:19px"><strong>Grossed-up payment = Net amount ÷ (1 − combined tax rate)</strong></p>
-<p>Example: to net $10,000 with 22% federal + 7.65% FICA + 5% state (34.65% combined), the employer must pay $10,000 ÷ 0.6535 = <strong>$15,302</strong>. The gross-up itself is taxable too, which is why the result is more than just adding 34.65%.</p>
-<p>Employers use several methods: <em>flat-rate gross-up</em> (supplemental rates above), <em>marginal gross-up</em> (based on your actual bracket) and <em>true-up</em> (recalculated after year-end using your real return). When negotiating, ask which method is used and whether state and local taxes are included.</p>
-
-<!-- DEDUCTION -->
-<h2 id="deduction">Can you deduct moving expenses in 2026?</h2>
-<p><strong>On your federal return: no</strong>, for nearly everyone. The moving expense deduction (IRC §217) and the exclusion for qualified moving reimbursements (IRC §132(g)) were suspended for 2018–2025 and then permanently eliminated for civilians by the One Big Beautiful Bill Act. You cannot offset a taxable relocation bonus with your moving receipts on Form 1040.</p>
-<p>Who still qualifies:</p>
-<ul class="tight">
- <li><strong>Active-duty military</strong> moving under orders for a permanent change of station (Form 3903)</li>
- <li><strong>Intelligence community</strong> employees and new appointees (not in the Armed Forces) who move because of a change in assignment, for tax years beginning after December 31, 2025</li>
-</ul>
-<p><strong>On your state return: maybe.</strong> Some states never adopted the federal suspension. California, New York, Pennsylvania, Massachusetts, Arkansas and Hawaii, among others, have allowed a moving expense deduction or exclusion on the state return. Rules change, so confirm with your state's revenue department before filing.</p>
-
-<!-- STATE -->
-<h2 id="state">State taxes on relocation bonuses</h2>
-<p>State tax is where relocation bonuses get complicated, because you may owe tax to <em>two</em> states in the year you move.</p>
-<ul>
- <li><strong>No wage income tax:</strong> Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming. No state tax is withheld on your bonus.</li>
- <li><strong>Flat supplemental rates:</strong> many states publish a flat supplemental withholding rate (similar to the federal 22%). Others use their regular withholding tables.</li>
- <li><strong>Which state taxes it?</strong> Generally the state where you perform the work the bonus relates to. A bonus paid before your start date while you still live in the old state can be sourced to the old state, the new state, or allocated between them depending on state rules.</li>
- <li><strong>Part-year returns:</strong> in the move year you usually file part-year resident returns in both states and claim a credit for taxes paid to the other state to avoid double taxation.</li>
-</ul>
-<p>If you are moving from a high-tax state to a no-tax state, the timing of the payment (before or after you establish residency) can materially change the state tax bill. Ask HR when and how the bonus will be paid.</p>
-
-<!-- REPAY -->
-<h2 id="repay">Repaying a relocation bonus (clawbacks)</h2>
-<p>Most relocation agreements require you to pay back some or all of the bonus if you leave within 12–24 months. The tax treatment depends on <strong>when</strong> you repay:</p>
-<h3>Repaid in the same calendar year</h3>
-<p>Your employer should reduce your Box 1, Social Security and Medicare wages on your W-2, and refund the employee FICA. You are not taxed on money you gave back. Many agreements ask you to repay only the <em>net</em> (after-tax) amount for this reason; others require the full gross, so read the contract.</p>
-<h3>Repaid in a later year</h3>
-<ul class="tight">
- <li><strong>$3,000 or less:</strong> under current law this is generally a miscellaneous itemized deduction, which is not allowed, so you usually cannot recover the income tax.</li>
- <li><strong>More than $3,000:</strong> the <strong>claim of right</strong> rule (IRC §1341) applies. You can either deduct the repayment as an itemized deduction or take a credit equal to the tax the amount added in the earlier year, whichever is better.</li>
- <li><strong>Social Security and Medicare:</strong> ask your employer to issue a Form W-2c and refund the over-collected FICA; if they will not, claim it on Form 843.</li>
-</ul>
-<div class="note"><strong>Tip:</strong> before signing, negotiate a pro-rated clawback (for example, 1/12 forgiven for each month worked) and a repayment based on the net amount you actually received.</div>
-
-<!-- REDUCE -->
-<h2 id="reduce">How to reduce the tax on a relocation bonus</h2>
-<ol>
- <li><strong>Negotiate a gross-up.</strong> The single most valuable ask. Make sure it covers state and local tax, not just federal.</li>
- <li><strong>Ask for a direct-billed move or a higher base salary instead</strong> if the company refuses a gross-up but will cover services directly; at least the full cost is covered.</li>
- <li><strong>Time the payment.</strong> A bonus received in a lower-income year (for example, a year with months off between jobs) is taxed at a lower marginal rate when you file.</li>
- <li><strong>Increase 401(k) contributions</strong> from the paycheck that includes the bonus, if your plan allows deferral from bonuses. This lowers federal (and most state) taxable income.</li>
- <li><strong>Check state deductions</strong> for moving expenses in states that still allow them.</li>
- <li><strong>Review your withholding</strong> with the IRS Tax Withholding Estimator after a large bonus, so you are not surprised by a bill or overpaying all year.</li>
- <li><strong>Keep every receipt.</strong> Even without a federal deduction, receipts are needed for state returns, employer reimbursements and any later clawback dispute.</li>
-</ol>
-
-<!-- FAQ -->
-<h2 id="faq">Relocation bonus tax FAQ</h2>
-<details open><summary>Is a relocation bonus taxable?</summary><p>Yes. A relocation bonus is taxable income. The IRS treats it as supplemental wages, so it is subject to federal income tax, Social Security, Medicare and, in most states, state income tax. It appears in Box 1 of your W-2.</p></details>
-<details><summary>What is the tax rate on a relocation bonus?</summary><p>Most employers withhold a flat 22% federal income tax (37% above $1 million of supplemental wages in a year), plus 6.2% Social Security and 1.45% Medicare, plus state tax. Your real tax is settled at your marginal rate when you file.</p></details>
-<details><summary>Why was so much taken out of my relocation bonus?</summary><p>Withholding on a bonus combines 22% federal, 7.65% FICA and state tax, often 30–40% in total. If payroll used the aggregate method, the system treated your bonus paycheck as if you earned that much every period, which pushes withholding even higher. Any excess comes back as a refund when you file.</p></details>
-<details><summary>Can I deduct moving expenses in 2026?</summary><p>Not on your federal return, unless you are active-duty military moving under orders or, starting in 2026, a qualifying member of the intelligence community. Some states still allow a deduction.</p></details>
-<details><summary>Is a relocation reimbursement taxed differently from a lump-sum bonus?</summary><p>For most civilian employees, no. Reimbursements and direct payments to movers are taxable wages too. The difference is flexibility: a lump sum is yours to spend, while reimbursements are tied to actual costs.</p></details>
-<details><summary>What is a relocation tax gross-up?</summary><p>Extra money an employer adds so that, after withholding, you net the full promised amount. Net amount ÷ (1 − combined tax rate) gives the grossed-up payment.</p></details>
-<details><summary>Do I get the tax back if I repay a relocation bonus?</summary><p>If you repay in the same calendar year, your employer reduces your W-2 wages. If you repay in a later year and the amount is over $3,000, the claim-of-right rule (IRC §1341) lets you take a deduction or a credit. Overpaid FICA is recovered through the employer or Form 843.</p></details>
-<details><summary>Does a relocation bonus count toward my 401(k) match?</summary><p>It depends on your plan's definition of compensation. Many plans exclude relocation payments from eligible pay; check your summary plan description.</p></details>
-<details><summary>Is a relocation bonus taxed for international moves?</summary><p>US citizens and green card holders are taxed on worldwide income, so a relocation bonus for a move abroad is still US-taxable. It may qualify for the Foreign Earned Income Exclusion or foreign tax credits depending on where the work is performed. Inbound employees moving to the US are generally taxed on it as US-source wages.</p></details>
-
-</main>
+<div class="cta-band">
+ <div>
+  <h2>Know your number before you sign</h2>
+  <p>Estimate your take-home or the gross-up to ask for in under a minute.</p>
+ </div>
+ <a class="btn btn-green" href="#calculator">Open the calculator <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
+</div>
 
 <footer>
- <div class="wrap">
-  <p><strong>Disclaimer:</strong> This page is general information about US federal and state tax rules for the 2026 tax year, not tax, legal or financial advice. Tax outcomes depend on your full situation and your employer's payroll practices. Consult a qualified tax professional or the IRS (Publication 15, Publication 15-T, Publication 521 and Publication 525) before acting.</p>
-  <p>© 2026 Relocation Bonus Tax</p>
+ <div class="container">
+  <div class="cols">
+   <div>
+    <a class="logo" href="#top"><span class="logo-mark"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>Relocation<span>Tax</span></a>
+    <p>Plain-English guide to how relocation bonuses, moving reimbursements and gross-ups are taxed in the United States, updated for 2026.</p>
+   </div>
+   <div>
+    <h5>Guide</h5>
+    <ul>
+     <li><a href="#calculator">Tax calculator</a></li>
+     <li><a href="#rates">2026 tax rates</a></li>
+     <li><a href="#grossup">Gross-ups</a></li>
+     <li><a href="#state">State taxes</a></li>
+     <li><a href="#repay">Repaying a bonus</a></li>
+    </ul>
+   </div>
+   <div>
+    <h5>IRS references</h5>
+    <ul>
+     <li>Publication 15 (Employer's Tax Guide)</li>
+     <li>Publication 15-T (Withholding)</li>
+     <li>Publication 521 (Moving Expenses)</li>
+     <li>Publication 525 (Taxable Income)</li>
+     <li>Form 843 · Form 3903</li>
+    </ul>
+   </div>
+  </div>
+  <div class="bottom">
+   <strong style="color:#cbd5e1">Disclaimer:</strong> This page is general information about US federal and state tax rules for the 2026 tax year, not tax, legal or financial advice. Tax outcomes depend on your full situation and your employer's payroll practices. Consult a qualified tax professional before acting.<br>© 2026 RelocationTax
+  </div>
  </div>
 </footer>
 
@@ -305,42 +675,52 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding:28px 0 40px;font
  const $=id=>document.getElementById(id);
  let mode='net';
  const fmt=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
- function rates(){
+ const pct=n=>(+(n*100).toFixed(2))+'%';
+ function render(){
+  const a=Math.max(0,parseFloat($('amount').value)||0);
   const fed=$('million').checked?0.37:0.22;
   const ss=$('ssCap').checked?0:0.062;
   const med=0.0145+($('addlMed').checked?0.009:0);
   const st=Math.max(0,parseFloat($('state').value)||0)/100;
   const lc=Math.max(0,parseFloat($('local').value)||0)/100;
-  return {fed,ss,med,st,lc,total:fed+ss+med+st+lc};
- }
- function render(){
-  const a=Math.max(0,parseFloat($('amount').value)||0);
-  const r=rates();
+  const total=fed+ss+med+st+lc;
   let gross,net;
-  if(mode==='net'){gross=a;net=a*(1-r.total);}
-  else{net=a;gross=r.total<1?a/(1-r.total):0;}
-  const rows=[
-   ['Federal income tax ('+(r.fed*100)+'%)',gross*r.fed],
-   ['Social Security ('+(r.ss*100).toFixed(1)+'%)',gross*r.ss],
-   ['Medicare ('+(r.med*100).toFixed(2)+'%)',gross*r.med],
-   ['State ('+(r.st*100).toFixed(2)+'%)',gross*r.st],
-   ['Local ('+(r.lc*100).toFixed(2)+'%)',gross*r.lc]
+  if(mode==='net'){gross=a;net=a*(1-total);}else{net=a;gross=total<1?a/(1-total):0;}
+  const parts=[
+   ['Take-home',net,'#10b981'],
+   ['Federal '+pct(fed),gross*fed,'#3b82f6'],
+   ['FICA '+pct(ss+med),gross*(ss+med),'#8b5cf6'],
+   ['State + local '+pct(st+lc),gross*(st+lc),'#f59e0b']
   ];
-  $('headline').innerHTML = mode==='net'
-   ? 'You take home about <div class="big">'+fmt(net)+'</div><span style="color:var(--muted)">'+(r.total*100).toFixed(2)+'% withheld in total</span>'
-   : 'Your employer needs to pay about <div class="big">'+fmt(gross)+'</div><span style="color:var(--muted)">for you to net '+fmt(net)+' ('+fmt(gross-net)+' gross-up)</span>';
-  $('breakdown').innerHTML='<tr><th>Item</th><th class="num">Amount</th></tr><tr><td>Gross payment</td><td class="num">'+fmt(gross)+'</td></tr>'
-   + rows.filter(x=>x[1]>0).map(x=>'<tr><td>'+x[0]+'</td><td class="num">−'+fmt(x[1])+'</td></tr>').join('')
-   + '<tr><th>Net (take-home)</th><th class="num">'+fmt(net)+'</th></tr>';
+  if(mode==='net'){
+   $('resLabel').textContent='Estimated take-home';
+   $('resBig').textContent=fmt(net);
+   $('resSub').textContent=pct(total)+' withheld · '+fmt(gross-net)+' in taxes';
+  }else{
+   $('resLabel').textContent='Your employer should pay';
+   $('resBig').textContent=fmt(gross);
+   $('resSub').textContent='to net '+fmt(net)+' · gross-up of '+fmt(gross-net);
+  }
+  $('bar').innerHTML=gross>0?parts.map(p=>'<i style="width:'+(p[1]/gross*100)+'%;background:'+p[2]+'"></i>').join(''):'';
+  $('legend').innerHTML=parts.map(p=>'<div><span><i class="sw" style="background:'+p[2]+'"></i>'+p[0]+'</span><b>'+fmt(p[1])+'</b></div>').join('');
  }
- document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
   mode=b.dataset.mode;
-  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
-  $('amountLabel').textContent = mode==='net'?'Relocation bonus (gross)':'Amount you want to net';
+  document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  $('amountLabel').textContent=mode==='net'?'Relocation bonus (gross)':'Amount you want to net';
   render();
  }));
  ['amount','state','local','ssCap','addlMed','million'].forEach(id=>$(id).addEventListener('input',render));
  render();
+
+ // Active TOC link
+ const links=[...document.querySelectorAll('.toc a')];
+ const map=new Map(links.map(l=>[l.getAttribute('href').slice(1),l]));
+ const obs=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const l=map.get(e.target.id);if(l)l.classList.add('active');}});
+ },{rootMargin:'-30% 0px -60% 0px'});
+ map.forEach((_,id)=>{const s=document.getElementById(id);if(s)obs.observe(s);});
+ document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.nav').classList.remove('open')));
 })();
 </script>
 </body>
