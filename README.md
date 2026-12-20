@@ -1,5 +1,5 @@
 # Relocation Bonus Tax
 
-One-page site targeting the keyword **relocation bonus tax**: 2026 rates, calculator (net and gross-up), worked example, lump sum vs reimbursement, moving-expense deduction status after the OBBBA, state taxes, clawback repayment, and an FAQ with FAQPage schema.
+One-page site for the keyword **relocation bonus tax**. Plain HTML: CSS and JS are inline, no build step, no external dependencies.
 
-Static HTML, no build step. If you move it to a custom domain, update the canonical URL, og:url, the JSON-LD URL, robots.txt and sitemap.xml.
+Open `index.html` in any browser (double-click it).
