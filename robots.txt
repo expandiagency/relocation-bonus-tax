@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://expandiagency.github.io/relocation-bonus-tax/sitemap.xml
